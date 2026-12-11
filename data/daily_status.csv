@@ -159,4 +159,4 @@
 2026-12-08,complete,868,/home/runner/work/music-chart-heartbeat/music-chart-heartbeat/outputs/music_charts_2026-12-08.xlsx,2026-12-08T11:35:55+08:00,2026-12-08 完成，生成 music_charts_2026-12-08.xlsx，共 868 行。
 2026-12-09,complete,868,/home/runner/work/music-chart-heartbeat/music-chart-heartbeat/outputs/music_charts_2026-12-09.xlsx,2026-12-09T15:05:56+08:00,2026-12-09 完成，生成 music_charts_2026-12-09.xlsx，共 868 行。
 2026-12-10,complete,868,/home/runner/work/music-chart-heartbeat/music-chart-heartbeat/outputs/music_charts_2026-12-10.xlsx,2026-12-10T11:45:37+08:00,2026-12-10 完成，生成 music_charts_2026-12-10.xlsx，共 868 行。
-2026-12-11,failed,865,,,每日更新榜单的平台显示日期不一致，等待后续候补触发重试：QQ音乐-热歌榜: 2026-12-10；QQ音乐-飙升榜: 2026-12-10；酷狗音乐-热歌榜: 2026-12-11；酷狗音乐-飙升榜: 2026-12-11
+2026-12-11,complete,867,/home/runner/work/music-chart-heartbeat/music-chart-heartbeat/outputs/music_charts_2026-12-11.xlsx,2026-12-11T14:13:17+08:00,2026-12-11 完成，生成 music_charts_2026-12-11.xlsx，共 867 行。
