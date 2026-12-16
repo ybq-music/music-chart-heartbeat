@@ -1,9 +1,9 @@
 # 音乐榜单每日采集状态
 
-- 状态：每日更新榜单的平台显示日期不一致，等待后续候补触发重试：QQ音乐-热歌榜: 2026-12-15；QQ音乐-飙升榜: 2026-12-15；酷狗音乐-热歌榜: 2026-12-16；酷狗音乐-飙升榜: 2026-12-16
+- 状态：2026-12-16 完成，生成 music_charts_2026-12-16.xlsx，共 874 行。
 - 采集起始日期：2026-07-09
 - 目标天数：不限制
-- 已完成天数：160
+- 已完成天数：161
 - 首次运行日期：2026-07-05
 
 ## 已生成表格
@@ -168,3 +168,4 @@
 - 2026-12-13: [music_charts_2026-12-13.xlsx](/home/runner/work/music-chart-heartbeat/music-chart-heartbeat/outputs/music_charts_2026-12-13.xlsx)
 - 2026-12-14: [music_charts_2026-12-14.xlsx](/home/runner/work/music-chart-heartbeat/music-chart-heartbeat/outputs/music_charts_2026-12-14.xlsx)
 - 2026-12-15: [music_charts_2026-12-15.xlsx](/home/runner/work/music-chart-heartbeat/music-chart-heartbeat/outputs/music_charts_2026-12-15.xlsx)
+- 2026-12-16: [music_charts_2026-12-16.xlsx](/home/runner/work/music-chart-heartbeat/music-chart-heartbeat/outputs/music_charts_2026-12-16.xlsx)
