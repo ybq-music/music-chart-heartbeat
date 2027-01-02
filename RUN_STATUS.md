@@ -1,9 +1,9 @@
 # 音乐榜单每日采集状态
 
-- 状态：2027-01-02 本次只成功 5/6 个榜单，等待后续候补触发重试。
+- 状态：2027-01-02 完成，生成 music_charts_2027-01-02.xlsx，共 871 行。
 - 采集起始日期：2026-07-09
 - 目标天数：不限制
-- 已完成天数：177
+- 已完成天数：178
 - 首次运行日期：2026-07-05
 
 ## 已生成表格
@@ -185,3 +185,4 @@
 - 2026-12-30: [music_charts_2026-12-30.xlsx](/home/runner/work/music-chart-heartbeat/music-chart-heartbeat/outputs/music_charts_2026-12-30.xlsx)
 - 2026-12-31: [music_charts_2026-12-31.xlsx](/home/runner/work/music-chart-heartbeat/music-chart-heartbeat/outputs/music_charts_2026-12-31.xlsx)
 - 2027-01-01: [music_charts_2027-01-01.xlsx](/home/runner/work/music-chart-heartbeat/music-chart-heartbeat/outputs/music_charts_2027-01-01.xlsx)
+- 2027-01-02: [music_charts_2027-01-02.xlsx](/home/runner/work/music-chart-heartbeat/music-chart-heartbeat/outputs/music_charts_2027-01-02.xlsx)
